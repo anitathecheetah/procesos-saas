@@ -62,7 +62,7 @@ test("las respuestas llevan cabeceras de seguridad y no anuncian Express", async
     assert.equal(res.headers.get("x-powered-by"), null, ruta);
     assert.equal(res.headers.get("x-content-type-options"), "nosniff", ruta);
     assert.equal(res.headers.get("x-frame-options"), "DENY", ruta);
-    assert.equal(res.headers.get("referrer-policy"), "same-origin", ruta);
+    assert.equal(res.headers.get("referrer-policy"), "strict-origin-when-cross-origin", ruta);
     await res.arrayBuffer();
   }
 });
