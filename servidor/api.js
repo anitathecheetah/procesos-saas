@@ -45,7 +45,7 @@ function crearApp(sistema, { sesiones = new Sesiones(), registro = crearRegistro
     res.set({
       "X-Content-Type-Options": "nosniff",
       "X-Frame-Options": "DENY",
-      "Referrer-Policy": "same-origin",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
     });
     next();
   });
